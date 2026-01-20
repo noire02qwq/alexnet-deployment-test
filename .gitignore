@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.trt
+*.engine
+triton_model_repository/
+alexnet.onnx
+.ipynb_checkpoints/
